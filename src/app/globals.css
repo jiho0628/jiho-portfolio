@@ -470,19 +470,23 @@ h3 {
   order: 2;
 }
 
+/* 球はキャンバスの 72% の大きさで描かれる。残りは光のにじみ */
 .work-orb {
   justify-self: center;
-  width: min(100%, 22rem);
+  width: min(100%, 30rem);
   aspect-ratio: 1;
+}
+
+/* WebGL が使えないときの代わり */
+.work-orb[data-fallback='true'] {
+  scale: 0.72;
   border-radius: 50%;
-  box-shadow:
-    inset -1.5rem -2rem 4rem rgb(0 0 0 / 0.78),
-    0 0 4.5rem -1.25rem var(--atmo);
+  background: radial-gradient(circle at 32% 30%, var(--atmo) 0%, rgb(8 13 30) 72%);
 }
 
 /* 2 つ目からは球を小さくして、文を主役にする */
 .work:nth-child(n + 3) .work-orb {
-  width: min(70%, 13rem);
+  width: min(80%, 19rem);
 }
 
 .work h3 {
@@ -552,7 +556,8 @@ h3 {
   .work-orb,
   .work:nth-child(n + 3) .work-orb {
     justify-self: start;
-    width: 7.5rem;
+    width: 11rem;
+    margin: -1.5rem 0 -1.25rem -1.5rem;
   }
 }
 

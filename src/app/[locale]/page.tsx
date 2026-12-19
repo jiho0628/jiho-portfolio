@@ -2,10 +2,11 @@ import Image from 'next/image';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import ContactForm from '@/components/ContactForm';
 import Nav from '@/components/Nav';
+import PlanetOrb from '@/components/PlanetOrb';
 import Reveal from '@/components/Reveal';
 import Stage, { type Slide } from '@/components/Stage';
 import Starfield from '@/components/Starfield';
-import { atmoColor, sphereBackground } from '@/lib/planets';
+import { atmoColor } from '@/lib/planets';
 
 type Work = {
     id: string;
@@ -69,7 +70,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                                 className="work reveal"
                                 style={{ '--atmo': atmoColor(w.id) } as React.CSSProperties}
                             >
-                                <div className="work-orb" style={{ backgroundImage: sphereBackground(w.id) }} aria-hidden="true" />
+                                <PlanetOrb id={w.id} />
                                 <div className="work-body">
                                     <p className="meta">
                                         {w.kind}
