@@ -1,346 +1,258 @@
 {
-    "AboutMe": {
-        "title": "",
-        "intro": "初めまして！",
-        "description": "こんにちは、柳 智浩（りゅう じほ）と申します。中国人の両親のもと、千葉県で生まれ育ち、大学進学を機に京都へ移住しました。\n趣味は旅行で、いつか日本全国と世界中を旅するのが夢です。見たことのない景色や文化に触れることが、自分の成長にもつながると信じています。\n現在は、京都大学工学部情報学科に所属しています。研究室は谷口研究室に所属しており、マルチモーダルAIについて研究しました。プレ研究では、画像とテキストを組み合わせたAIシステムの開発に取り組みました。また、アメリカ・アリゾナ州の大学へ1年間留学し、現地でもコンピュータサイエンスを学びました。\n今は、AIの研究ができるフルスタックエンジニアを目指して、主にバックエンドをはじめ、フロントエンド、インフラまで幅広く挑戦しています。自分の作ったプロダクトが人の役に立ち、少しでも世の中を良くすることが一番の喜びだと思っています。そのために、現在もさまざまな技術分野の学習に励んでいます。"
-    },
-    "Education": {
-        "intro": "2021年4月に大学に入学をし、1年間の留学を終え、2026年3月に卒業予定です。\n その後大学院に進学し、2028年3月に卒業予定です。\nアイコンをクリックして大学のホームページを見ることができます。",
-        "edu1": {
-            "period": "2021/04 - 現在",
-            "name": "京都大学　工学部　情報学科",
-            "description": "現在学部４回生で、数学や物理といった基礎科目に加え、コンピュータサイエンス、グラフ理論、アルゴリズム、人工知能など、幅広い分野を学んできました。"
-        },
-        "edu2": {
-            "period": "2024/08 - 2025/05",
-            "name": "アリゾナ州立大学",
-            "description": "学部４回生の時に、１年間アリゾナ州にあるアリゾナ州立大学にコンピューターサイエンスを専攻として、交換留学をしました。現地の生徒たちと一緒に授業を受けることはとても良い刺激になりました。また、アリゾナ州立大学は、留学生の受け入れがアメリカの中でも最大級で、アメリカ人をはじめメキシコ人、スペイン人、サウジアラビア人、パキスタン人、タイ人、ドイツ人、イタリア人など日本で生活していてはあまり出会う機会のない国の人々と交流することができました。"
-        }
-    },
-    "Experience": {
-        "intro": "インターンの経歴です。今後も長期、短期含め色々なインターンを経験したいと考えています。\nアイコンをクリックして会社のホームページを見ることができます。",
-        "exp1": {
-            "period": "2024/03 - 2024/07",
-            "name": "muilab Inc.",
-            "description": "長期インターンの予定でしたが、留学を機に一度お休みをしています。主にAWSを使ってインフラの構築に携わっていました。また、TypeScriptでテストケースを書いていました。"
-        },
-        "exp2": {
-            "period": "2024/05 - 現在",
-            "name": "StarUp Inc.",
-            "description": "長期インターンとして働いています。主に、AIの開発、バックエンドの構築に携わっています。また、図面管理サービスのプロダクトのPMとしても携わっています。"
-        }
-    },
-    "Skills": {
-        "intro": "バックエンドを中心に幅広く学んでいます。\n現在はフロントエンド、クラウドにも挑戦中です。",
-        "groups": {
-            "Frontend": {
-                "title": "フロントエンド",
-                "items": {
-                    "TypeScript": {
-                        "name": "TypeScript",
-                        "description": "StarUpでの図面管理システムの作成の際に使用しました。環境構築から実装までできます。このポートフォリオ作成の際にも使用しています。",
-                        "icon": "typescript.svg",
-                        "rating": "3"
-                    },
-                    "HTML": {
-                        "name": "HTML",
-                        "description": "主にTypeScriptとReactでフロントエンドを実装する際に使用するため独学で学びました。",
-                        "icon": "html.svg",
-                        "rating": "3"
-                    },
-                    "CSS3": {
-                        "name": "CSS3",
-                        "description": "主にTypeScriptとReactでの実装の際に使用するため、独学で学びました。",
-                        "icon": "css3.svg",
-                        "rating": "3"
-                    },
-                    "React": {
-                        "name": "React",
-                        "description": "StarUpでの図面管理システムの作成の際とこのポートフォリオに使用しました。簡単な実装ができます。",
-                        "icon": "react.svg",
-                        "rating": "3"
-                    },
-                    "Nextjs": {
-                        "name": "Next.js",
-                        "description": "StarUpでの図面管理システムとこのポートフォリオに使用しました。",
-                        "icon": "nextjs.svg",
-                        "rating": "2"
-                    },
-                    "Tailwind": {
-                        "name": "Tailwind",
-                        "description": "CSSをより豊かにするために独学で勉強中です。このポートフォリオでも使用しています。",
-                        "icon": "tailwind.svg",
-                        "rating": "2"
-                    }
-                }
-            },
-            "Backend": {
-                "title": "バックエンド",
-                "items": {
-                    "Python": {
-                        "name": "Python",
-                        "description": "大学の授業から今まで約4年間使用しています。StarUpでの図面管理システムのバックエンドで使用しました。ほぼ全ての実装を問題なくできます。",
-                        "icon": "python.svg",
-                        "rating": "4"
-                    },
-                    "FastAPI": {
-                        "name": "FastAPI",
-                        "description": "StarUpの図面管理システムで使用しました。API設計の経験もあります。",
-                        "icon": "FastAPI.svg",
-                        "rating": "4"
-                    },
-                    "Java": {
-                        "name": "Java",
-                        "description": "大学の授業で使用しました。京大では、Javaを使って遺伝アルゴリズムでマリオをクリアするAIを作りました。留学先では、Javaを使って5人のチームでスタンドアロンの簡単なRedditのようなアプリを作成しました。",
-                        "icon": "java.svg",
-                        "rating": "3"
-                    },
-                    "C_Cpp": {
-                        "name": "C/C++",
-                        "description": "大学の授業で使用しました。基礎的な文法を理解しています。",
-                        "icon": "ccpp.svg",
-                        "rating": "2"
-                    },
-                    "Swift": {
-                        "name": "Swift",
-                        "description": "留学先の大学の授業で使用しました。MongoDBを使用した簡単な家計簿アプリを作成しました。",
-                        "icon": "swift.svg",
-                        "rating": "2"
-                    }
-                }
-            },
-            "Database": {
-                "title": "データベース",
-                "items": {
-                    "MySQL": {
-                        "name": "MySQL",
-                        "description": "StarUpの図面管理システムでMySQLを使用していました。",
-                        "icon": "mysql.svg",
-                        "rating": "4"
-                    },
-                    "Qdrant": {
-                        "name": "Qdrant",
-                        "description": "StarUpの図面管理システムで図面のベクトルを保存するために使用していました。Pythonでの操作、UIからの簡単な操作ができます。",
-                        "icon": "qdrant.svg",
-                        "rating": "3"
-                    }
-                }
-            },
-            "Infrastructure": {
-                "title": "インフラ / クラウド",
-                "items": {
-                    "AWS": {
-                        "name": "AWS",
-                        "description": "mui labでS3、lambdaなどを使用していました。また、StarUpでもS3、RDS、CloudFrontなどを使用して、画像、メタデータを管理していました。",
-                        "icon": "aws.svg",
-                        "rating": "3"
-                    },
-                    "GoogleColab": {
-                        "name": "Google Colab",
-                        "description": "機械学習の際に主に使用しています。StarUpでの漢字手書き認識AIの学習、図面管理システムの図面検知AIの学習の際に使用しました。",
-                        "icon": "googlecolab.svg",
-                        "rating": "4"
-                    },
-                    "Docker": {
-                        "name": "Docker",
-                        "description": "主に実務で多用しています。簡単なコンテナの作成、コマンド操作ができます。",
-                        "icon": "docker.svg",
-                        "rating": "3"
-                    },
-                    "GitGitHub": {
-                        "name": "Git / GitHub",
-                        "description": "バージョン管理の際に使用しています。基礎的なコマンド操作ができます。",
-                        "icon": "gitgithub.svg",
-                        "rating": "4"
-                    },
-                    "Django": {
-                        "name": "Django",
-                        "description": "勉強のために簡単なtwitterアプリ作成の際に使用しました。",
-                        "icon": "django.svg",
-                        "rating": "2"
-                    }
-                }
-            },
-            "MachineLearning": {
-                "title": "機械学習",
-                "items": {
-                    "OpenCV": {
-                        "name": "OpenCV",
-                        "description": "StarUpの図面管理システムの図面検知ロジックで使用しています。",
-                        "icon": "opencv.svg",
-                        "rating": "3"
-                    },
-                    "PyTorch": {
-                        "name": "PyTorch",
-                        "description": "StarUpの図面管理システムの図面検知ロジックで使用しています。また、プレ研究の際にVAEを作成する際に使用しました。",
-                        "icon": "pytorch.svg",
-                        "rating": "3"
-                    },
-                    "TensorFlow": {
-                        "name": "TensorFlow",
-                        "description": "StarUpの漢字手書き認識AI学習の際に使用しました。また、大学の授業の手書き認識の際にも使用しました。",
-                        "icon": "tensorflow.svg",
-                        "rating": "2"
-                    }
-                }
-            },
-            "Etc": {
-                "title": "その他",
-                "items": {
-                    "TOEIC": {
-                        "name": "TOEIC",
-                        "description": "2024年4月にTOEICで915点を獲得しました。内訳は、それぞれ495点中リスニング470点、リーディング450点です。",
-                        "icon": "ets.svg",
-                        "rating": "4"
-                    },
-                    "TOEFL": {
-                        "name": "TOEFL",
-                        "description": "2023年12月にTOEFL iBTで93点を獲得しました。内訳はそれぞれ30点中リーディング22点、リスニング25点、スピーキング21点、ライティング30点です。",
-                        "icon": "ets.svg",
-                        "rating": "4"
-                    }
-                }
-            }
-        }
-    },
-    "Products": {
-        "intro": "自分が携わったプロダクト、制作物です。今後も更新していきます。",
-        "detail": "詳細",
-        "skills": "技術スタック",
+  "Meta": {
+    "title": "柳 智浩 | Jiho Ryuu",
+    "description": "製造業向けの図面管理 SaaS と、図面から 3D モデルを作る AI を開発しているソフトウェアエンジニア、柳 智浩のポートフォリオ。"
+  },
+  "Nav": {
+    "works": "Works",
+    "about": "About",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "menu": "メニュー",
+    "close": "閉じる"
+  },
+  "Stage": {
+    "label": "作品の切り替え",
+    "prev": "前へ",
+    "next": "次へ",
+    "slides": [
+      {
+        "id": "home",
+        "eyebrow": "Portfolio",
+        "title": "JIHO RYUU",
+        "line": "図面と AI のソフトウェアを作るエンジニア",
+        "cta": "作品を見る"
+      },
+      {
+        "id": "archaive",
+        "eyebrow": "Product",
+        "title": "ARCHAIVE",
+        "line": "製造業の図面を探せるようにする SaaS",
+        "cta": "詳しく見る"
+      },
+      {
+        "id": "drawing-to-3d",
+        "eyebrow": "Product",
+        "title": "2D → 3D",
+        "line": "紙の図面から 3D モデルを作る AI",
+        "cta": "詳しく見る"
+      },
+      {
+        "id": "agents",
+        "eyebrow": "Tooling",
+        "title": "AGENTS",
+        "line": "レビューと不具合の仕分けを AI に任せる仕組み",
+        "cta": "詳しく見る"
+      },
+      {
+        "id": "derby",
+        "eyebrow": "Personal",
+        "title": "DERBY",
+        "line": "スマホをコントローラーにするレースゲーム",
+        "cta": "詳しく見る"
+      }
+    ]
+  },
+  "Works": {
+    "title": "Works",
+    "lead": "仕事で作っているプロダクトと、個人で作っているもの。",
+    "roleLabel": "担当",
+    "stackLabel": "技術",
+    "items": [
+      {
+        "id": "archaive",
+        "title": "Archaive",
+        "kind": "図面管理 SaaS",
+        "period": "2024 – 現在",
+        "summary": "製造業の図面・案件・見積を一か所で管理し、AI で似た図面を探せるサービスです。バックエンドの担当から始め、今は画面・インフラ・AI まで受け持っています。",
+        "points": [
+          "バックエンドをオニオンアーキテクチャに組み直し、顧客・アカウント・書類の管理を移行",
+          "テスト基盤と CI（型検査、マイグレーションの検査）を整備",
+          "権限管理、BOM、見積書、協力先への見積依頼（調達）を設計から実装",
+          "図面や書類の項目を AI で読み取る機能と、その精度を比べるベンチマーク",
+          "図面への書き込み、3D データの差分表示、複数ページ図面の取り扱い"
+        ],
+        "role": "バックエンド / フロントエンド / インフラ / AI",
+        "stack": "Python, FastAPI, SQLAlchemy, Alembic, MySQL, PostgreSQL, Redis, Celery, Qdrant, TypeScript, React, Next.js, AWS (CDK), Claude API, Gemini API"
+      },
+      {
+        "id": "drawing-to-3d",
+        "title": "2D → 3D",
+        "kind": "図面から 3D モデルを作る AI",
+        "period": "2026 – 現在",
+        "summary": "2D の図面から寸法と公差を読み取り、3D モデルを組み立てるプロダクトです。作った形は画面上で確かめて直せ、CAD にそのまま渡せます。",
+        "points": [
+          "図面（PDF・TIFF・DXF）の寸法・公差の読み取りと、3D の値との突き合わせ",
+          "STEP の書き出し、SOLIDWORKS のマクロ出力、Onshape へのフィーチャ作成",
+          "3D ビューアと作業画面。縁や面を選んで、AI を使わずに直す操作",
+          "WAF・CloudFront・アクセスログ、AI 利用額の上限といった本番の運用",
+          "層の向きと型を CI で検査するリファクタリング"
+        ],
+        "role": "設計 / バックエンド / フロントエンド / インフラ",
+        "stack": "Python, FastAPI, TypeScript, React, OpenAPI, SSE, AWS, LLM API, STEP / DXF"
+      },
+      {
+        "id": "agents",
+        "title": "Agents",
+        "kind": "開発を回すための AI エージェント",
+        "period": "2026 – 現在",
+        "summary": "日々の開発の定型作業を Claude Code のスキルにして、エージェントに任せています。人は判断が要るところだけを見ます。",
+        "points": [
+          "PR をレビューして結果をタスクボードに残すスキル",
+          "不具合の報告を既存の issue・エラー監視・コードと突き合わせて仕分けるスキル",
+          "議事録や Slack、要件書から実装タスクを起こすスキル",
+          "それらを束ねる自分用のタスクボード"
+        ],
+        "role": "設計 / 実装",
+        "stack": "Claude Code, Claude API, GitHub Actions, Slack API, Sentry"
+      },
+      {
+        "id": "derby",
+        "title": "Derby",
+        "kind": "スマホで操作するレースゲーム",
+        "period": "2026",
+        "summary": "大きな画面にコースを映し、手元のスマホをコントローラーにして遊ぶ個人開発のゲームです。",
+        "points": [
+          "タップとジャイロで狙うスマホ操作",
+          "乗り物ごとの性能、アイテム、コースの調整",
+          "敵 AI と対戦用のアリーナ"
+        ],
+        "role": "個人開発",
+        "stack": ""
+      }
+    ]
+  },
+  "About": {
+    "title": "About",
+    "name": "柳 智浩",
+    "reading": "りゅう じほ",
+    "body": [
+      "中国人の両親のもと千葉で生まれ育ち、大学進学で京都に移りました。京都大学で情報学を学び、アリゾナ州立大学に 1 年間留学しています。",
+      "いまは StarUp で、製造業の図面を扱うソフトウェアを作っています。バックエンドから入り、画面、インフラ、AI へと担当を広げてきました。",
+      "作ったものが現場で使われ、誰かの仕事が少し楽になることがいちばんの喜びです。旅行が好きで、いつか日本中と世界中を回るつもりです。"
+    ]
+  },
+  "Experience": {
+    "title": "Experience",
+    "items": [
+      {
+        "period": "2024/05 – 現在",
+        "name": "StarUp Inc.",
+        "url": "https://starup01.jp/",
+        "role": "ソフトウェアエンジニア",
+        "body": "図面管理 SaaS「Archaive」のバックエンドから参加。現在は Archaive と、図面から 3D モデルを作るプロダクトの両方で、要件の整理から実装、リリース、運用までを担当しています。顧客の基幹システムとつなぐ連携も作っています。"
+      },
+      {
+        "period": "2024/03 – 2024/07",
+        "name": "muilab Inc.",
+        "url": "https://muilab.com/en/",
+        "role": "インターン",
+        "body": "AWS（S3、Lambda など）でのインフラ構築と、TypeScript でのテスト実装を担当しました。"
+      }
+    ]
+  },
+  "Skills": {
+    "title": "Skills",
+    "lead": "実務で使っているものを、使った場面と一緒に。",
+    "groups": [
+      {
+        "title": "AI",
         "items": [
-            {
-                "name": "product1",
-                "detail": "物体検出を高速かつ高精度に実現するディープラーニングベースのアルゴリズムであるYOLO（You Only Look Once）を自分でアノテーションしたデータで転移学習をしました。labelImgというツールを使用してアノテーションをし、その後そのデータを使ってすでにある重みからGoogle-Colabを使用して、追加学習をしました。アノテーションの際画像の前処理が大事になってきたためOpenCVを用いて解像度の調節や、マスク処理などをしました。また、検証用のために複数枚の画像を検証するコードを自作しました。（検証結果の画像は著作権の問題でここには載せていません。）この学習した重みは今、Archaiveという図面管理システムである図面内の部品を検知するために使用されています。",
-                "date": "2024/08",
-                "title": "YOLOを使った図面検知AI",
-                "image": [
-                    "/product/archaive/similar.png"
-                ],
-                "skill": [
-                    "Python",
-                    "Google-Colab",
-                    "OpenCV",
-                    "PyTorch",
-                    "Google Cloud Vision",
-                    "Git/GitHub"
-                ]
-            },
-            {
-                "name": "product2",
-                "detail": "StarUpで図面管理システムArchaiveの実装に携わりました。Arichaiveは図面を管理するデータベースでそれに加えて、AIによる類似図面検索が可能です。主に私はバックエンド側として携わり、データベースへのCRUD操作、エンドポイントの作成、新機能の開発へのPM、フルスタックとして携わりました。",
-                "date": "2024/09",
-                "title": "Archaive",
-                "image": [
-                    "/product/archaive/file_database.png",
-                    "/product/archaive/upload.png",
-                    "/product/archaive/project_database.png",
-                    "/product/archaive/project.png",
-                    "/product/archaive/drawing.png"
-                ],
-                "skill": [
-                    "Python",
-                    "FastAPI",
-                    "MySQL",
-                    "Redis",
-                    "PostgreSQL",
-                    "SQLAlchemy",
-                    "AWS",
-                    "Qdrant",
-                    "React",
-                    "TypeScript",
-                    "Next.js",
-                    "HTML",
-                    "CSS3",
-                    "Tailwind CSS",
-                    "Docker/Docker Compose",
-                    "Git/GitHub"
-                ]
-            },
-            {
-                "name": "product3",
-                "detail": "研究の一環で変分オートエンコーダ（VAE）を作成しました。VAEとはニューラルネットワークを用いた教師無し学習の手法の一つです。データセットはMNISTを使いました。",
-                "date": "2024/06",
-                "title": "変分オートエンコーダ",
-                "image": [
-                    "/product/vae/num7.png",
-                    "/product/vae/epic.png",
-                    "/product/vae/graph.png"
-                ],
-                "skill": [
-                    "Python",
-                    "PyTorch",
-                    "NumPy",
-                    "Matplotlib"
-                ]
-            },
-            {
-                "name": "product4",
-                "detail": "このサイトです。ある程度技術力がついてきたと思ったので、少しでも自分のことを知ってもらえたらと思って作成しました。全てデザインからコーディングまで全て自分で作成しました。",
-                "date": "2025/05",
-                "title": "ポートフォリオ",
-                "image": [
-                    "/product/portfolio/hero.png",
-                    "/product/portfolio/contact.png"
-                ],
-                "skill": [
-                    "TypeScript",
-                    "HTML",
-                    "CSS3",
-                    "Tailwind CSS",
-                    "React",
-                    "Next.js",
-                    "Slack",
-                    "Docker/Docker Compose",
-                    "Git/GitHub"
-                ]
-            },
-            {
-                "name": "product5",
-                "detail": "このポートフォリオで使用している技術です。Contactフォームからお問い合わせいただくと、私のスラックに転送されるようになっています。",
-                "date": "2025/05",
-                "title": "スラックへの通知",
-                "image": [
-                    "/product/slack/contact.png",
-                    "/product/slack/slack.png",
-                    "/product/slack/slack_detail.png"
-                ],
-                "skill": [
-                    "TypeScript",
-                    "Slack"
-                ]
-            },
-            {
-                "name": "product6",
-                "detail": "モバイルアプリ向けの手書き漢字認識モデルの開発に携わりました。スマホ向けの軽量なディープラーニングモデルであるEfficientNetを利用して、漢字のストロークデータを解析して、画像のみから認識精度を向上させるために追加学習をしました。",
-                "date": "2024/10",
-                "title": "手書き漢字認識のモデル開発",
-                "image": [
-                    "/product/kanji/kanji.png"
-                ],
-                "skill": [
-                    "Python",
-                    "Google-Colab",
-                    "TensorFlow",
-                    "Keras",
-                    "OpenCV",
-                    "scikit-learn",
-                    "Numpy",
-                    "Pandas",
-                    "Matplotlib",
-                    "MobileNet"
-                ]
-            }
+          { "name": "Claude API / Gemini API", "note": "図面・書類の項目の読み取り" },
+          { "name": "Claude Code", "note": "スキルを自作し、レビューや仕分けを自動化" },
+          { "name": "ベンチマーク設計", "note": "モデルと指示ごとの抽出精度を比較" },
+          { "name": "PyTorch / OpenCV", "note": "図面内の部品検出（YOLO の追加学習）" },
+          { "name": "TensorFlow / Keras", "note": "手書き漢字の認識モデル" }
         ]
-    },
-    "Contacts": {
-        "title": "Contacts",
-        "intro": "最後までご覧頂きありがとうございます。このサイトを通して私のことを少しでも知っていただければ幸いです。\nこのサイトや、私に関して何かコメントがありましたら、下記フォームをご利用ください。",
-        "name": "名前",
-        "email": "メールアドレス",
-        "comment": "コメント",
-        "send": "送信",
-        "sending": "送信中...",
-        "success": "ありがとうございます！メッセージを送信しました！",
-        "error": "失敗しました"
-    }
+      },
+      {
+        "title": "Backend",
+        "items": [
+          { "name": "Python / FastAPI", "note": "Archaive と 2D → 3D の API" },
+          { "name": "SQLAlchemy / Alembic", "note": "スキーマ設計とマイグレーション" },
+          { "name": "MySQL / PostgreSQL / Redis", "note": "業務データとキャッシュ" },
+          { "name": "Qdrant", "note": "類似図面検索のベクトル保存" },
+          { "name": "Celery", "note": "取り込みなどの非同期処理" },
+          { "name": "pytest / mypy / pyright", "note": "テスト基盤と型検査" }
+        ]
+      },
+      {
+        "title": "Frontend",
+        "items": [
+          { "name": "TypeScript / React / Next.js", "note": "業務画面と、このサイト" },
+          { "name": "3D ビューア", "note": "3D モデルの表示と差分" },
+          { "name": "Feature-Sliced Design", "note": "画面コードの境界づけ" }
+        ]
+      },
+      {
+        "title": "Infrastructure",
+        "items": [
+          { "name": "AWS", "note": "S3、RDS、Lambda、CloudFront、WAF" },
+          { "name": "AWS CDK", "note": "本番環境の構成管理" },
+          { "name": "Docker", "note": "開発環境とデプロイ" },
+          { "name": "GitHub Actions", "note": "CI と検査の自動化" },
+          { "name": "Sentry / PostHog", "note": "エラー監視と利用計測" }
+        ]
+      },
+      {
+        "title": "CAD",
+        "items": [
+          { "name": "DXF / DWG / STEP", "note": "図面と 3D データの読み書き" },
+          { "name": "SOLIDWORKS / Onshape", "note": "マクロ出力とフィーチャ作成" }
+        ]
+      },
+      {
+        "title": "Language",
+        "items": [
+          { "name": "日本語", "note": "母語" },
+          { "name": "英語", "note": "TOEIC 915（2024/04）、TOEFL iBT 93（2023/12）" }
+        ]
+      }
+    ]
+  },
+  "Education": {
+    "title": "Education",
+    "items": [
+      {
+        "period": "2026/04 –",
+        "name": "大学院 修士課程",
+        "body": "2028 年 3 月に修了予定。"
+      },
+      {
+        "period": "2021/04 – 2026/03",
+        "name": "京都大学 工学部 情報学科",
+        "body": "コンピュータサイエンス、アルゴリズム、人工知能を学びました。谷口研究室でマルチモーダル AI を研究し、画像とテキストを組み合わせたシステムを作りました。"
+      },
+      {
+        "period": "2024/08 – 2025/05",
+        "name": "アリゾナ州立大学",
+        "body": "コンピュータサイエンス専攻の交換留学。5 人のチームでのアプリ開発や、Swift での授業課題に取り組みました。"
+      }
+    ]
+  },
+  "Earlier": {
+    "title": "Earlier work",
+    "items": [
+      { "year": "2024", "title": "手書き漢字の認識モデル", "note": "モバイル向けの軽いモデルを追加学習" },
+      { "year": "2024", "title": "図面内の部品検出", "note": "自分でアノテーションしたデータで YOLO を追加学習" },
+      { "year": "2024", "title": "変分オートエンコーダ", "note": "研究の一環で MNIST を使って実装" },
+      { "year": "2025", "title": "このサイトの初版", "note": "デザインから実装まで。問い合わせは Slack に届く" }
+    ]
+  },
+  "Contact": {
+    "title": "Contact",
+    "lead": "仕事の相談、感想、質問をお待ちしています。",
+    "name": "名前",
+    "email": "メールアドレス",
+    "message": "メッセージ",
+    "send": "送信する",
+    "sending": "送信中",
+    "success": "送信しました。ありがとうございます。",
+    "error": "送信できませんでした。時間をおいてもう一度お試しください。",
+    "invalid": "入力内容を確認してください。"
+  },
+  "Footer": {
+    "top": "先頭に戻る"
+  }
 }

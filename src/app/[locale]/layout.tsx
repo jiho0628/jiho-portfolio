@@ -1,59 +1,49 @@
 import '../globals.css';
-import { setRequestLocale } from "next-intl/server";
+import type { Metadata } from 'next';
+import { Instrument_Serif, Noto_Sans_JP, Shippori_Mincho } from 'next/font/google';
 import { NextIntlClientProvider, hasLocale } from 'next-intl';
-import { getMessages } from 'next-intl/server';
-import BouncingBackGround from '@/components/BouncingBackGround';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 
-// メタデータ
-export const metadata = {
-  title: 'JIHO RYUU | PORTFOLIO',
-  description: "jiho's portfolio",
-  icons: {
-    icon: '/favicon.ico',
-  },
-};
+const display = Instrument_Serif({ weight: '400', subsets: ['latin'], variable: '--font-display', display: 'swap' });
+const mincho = Shippori_Mincho({ weight: ['500'], subsets: ['latin'], variable: '--font-mincho', display: 'swap', preload: false });
+const sans = Noto_Sans_JP({ weight: ['400', '500'], subsets: ['latin'], variable: '--font-sans', display: 'swap', preload: false });
 
-// ✅ locale ルートの静的生成
+type Params = Promise<{ locale: string }>;
+
+export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
+    const { locale } = await params;
+    const t = await getTranslations({ locale, namespace: 'Meta' });
+    return {
+        title: t('title'),
+        description: t('description'),
+        icons: { icon: '/favicon.ico' },
+        alternates: { languages: { ja: '/ja', en: '/en' } },
+    };
+}
+
 export function generateStaticParams() {
-  return [{ locale: 'ja' }, { locale: 'en' }];
+    return routing.locales.map((locale) => ({ locale }));
 }
 
 export default async function LocaleLayout({
-  //   children,
-  //   params: { locale }
-  // }: {
-  //   children: React.ReactNode;
-  //   params: { locale: string };
-  // }) {
-  children,
-  params,
-}: Readonly<{
-  children: React.ReactNode;
-  params: Promise<{ locale: string }>;
-}>) {
-  const { locale } = await params;
-  // 無効な言語の場合は404ページを表示
-  if (!hasLocale(routing.locales, locale)) {
-    notFound();
-  }
-  // if (!routing.locales.includes(locale)) {
-  //   notFound();
-  // }
+    children,
+    params,
+}: Readonly<{ children: React.ReactNode; params: Params }>) {
+    const { locale } = await params;
+    if (!hasLocale(routing.locales, locale)) {
+        notFound();
+    }
+    setRequestLocale(locale);
 
-  const messages = await getMessages();
-  setRequestLocale(locale);
-
-  return (
-    <html lang={locale}>
-      <body>
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          <div id="background-layer" className="fixed inset-0 pointer-events-none" />
-          <BouncingBackGround />
-          {children}
-        </NextIntlClientProvider>
-      </body>
-    </html>
-  );
+    return (
+        <html lang={locale} className={`${display.variable} ${mincho.variable} ${sans.variable}`}>
+            <body>
+                <NextIntlClientProvider locale={locale} messages={null}>
+                    {children}
+                </NextIntlClientProvider>
+            </body>
+        </html>
+    );
 }
