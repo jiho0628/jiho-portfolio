@@ -62,16 +62,6 @@ export const planets: Record<string, Planet> = {
 const css = (c: Rgb, k = 1) =>
     `rgb(${c.map((v) => Math.round(Math.min(1, v * k) * 255)).join(' ')})`;
 
-/** 作品一覧に置く小さな球（CSS だけで描く） */
-export function sphereBackground(id: string): string {
-    const p = planets[id] ?? planets.home;
-    return [
-        `radial-gradient(circle at 34% 26%, ${css(p.high, 1.05)} 0%, transparent 34%)`,
-        `radial-gradient(circle at 62% 58%, ${css(p.land)} 0%, transparent 46%)`,
-        `radial-gradient(circle at 38% 34%, ${css(p.sea, 1.5)} 0%, ${css(p.sea, 0.55)} 62%, ${css(p.sea, 0.12)} 100%)`,
-    ].join(', ');
-}
-
 export function atmoColor(id: string): string {
     return css((planets[id] ?? planets.home).atmo);
 }
